@@ -1,0 +1,8 @@
+[package]
+name = "solana-fee-wire-vectors"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Offline, dependency-free Solana legacy/v0 fee and compact-u16 wire vectors"
+
+[dependencies]
